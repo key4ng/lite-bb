@@ -364,4 +364,4 @@ cargo run -- pr list   # run the CLI directly without installing
 
 ## License
 
-MIT
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE) is a source-available license that excludes Anthropic and its affiliates. Independent users can still use `lite-bb` with Claude Code for their own purposes under Section 2(c). Redistributed copies and derivative works must carry forward the exclusion.
